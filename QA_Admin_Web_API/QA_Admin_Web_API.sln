@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QA_Admin_Web_API", "QA_Admin_Web_API.csproj", "{B837793A-A31E-4BC3-ACB9-C2B43DBDE977}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B837793A-A31E-4BC3-ACB9-C2B43DBDE977}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B837793A-A31E-4BC3-ACB9-C2B43DBDE977}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B837793A-A31E-4BC3-ACB9-C2B43DBDE977}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B837793A-A31E-4BC3-ACB9-C2B43DBDE977}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7F70E077-C6DD-49CB-9ECF-E530F67E5895}
+	EndGlobalSection
+EndGlobal
